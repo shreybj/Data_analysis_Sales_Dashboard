@@ -100,5 +100,9 @@ Monthly sales visualization
 Customer profitability analysis
 State-wise sales analysis
 
+### Dashboard 
+<img width="980" height="577" alt="Dashboard Screenshot" src="https://github.com/user-attachments/assets/83cc06e0-8a85-4169-9942-e5460ae1b797" />
+
+
 ## 9. Description
 An interactive Sales Analysis Dashboard built using Microsoft Excel. This project uses PivotTables, PivotCharts, KPI cards, Excel formulas, and Year & Category slicers to analyze sales, profit, customer performance, monthly trends, and state-wise sales distribution.
